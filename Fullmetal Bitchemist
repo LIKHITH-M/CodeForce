@@ -21,23 +21,16 @@ public class Main {
      * 1. Map:
      *      '0' -> +1
      *      '1' -> -1 ≡ 2 (mod 3)
-     *
      * 2. Let pref[i] be the prefix sum modulo 3.
-     *
      * 3. A substring is beautiful iff its balance modulo 3 is non-zero.
-     *
      * 4. Count occurrences of residues 0,1,2:
-     *
      *      total =
      *          cnt[0]*cnt[1]
      *        + cnt[0]*cnt[2]
      *        + cnt[1]*cnt[2]
-     *
      * 5. Purely alternating substrings are exceptions because no operation
      *    can be applied to them.
-     *
      * 6. Find maximal alternating segments [l,r].
-     *
      *    For every segment, count prefix residues inside [l,r+1]:
      *
      *          bad =
@@ -46,7 +39,6 @@ public class Main {
      *            + freq[1]*freq[2]
      *
      * 7. Single-character substrings are always beautiful.
-     *
      * Final answer:
      *
      *      answer = total - bad + n
